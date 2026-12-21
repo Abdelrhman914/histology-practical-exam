@@ -1,0 +1,47 @@
+[
+  {
+    "id": "e616eed8808b0fec56a421626bccfc1215179bd350a88587038cdf0c2011f480",
+    "name": "practical photos of the cells .pdf",
+    "pages": 60,
+    "size": 57499649,
+    "href": "/course/pdfs/photos.pdf",
+    "archive": "practical data.zip",
+    "role": "photos"
+  },
+  {
+    "id": "b41761f05d5ac964c9181de5902f2d6dae515033cecc8fef6a8ca370f6f7936f",
+    "name": "practical cells exam questions .pdf",
+    "pages": 45,
+    "size": 41122764,
+    "href": "/course/pdfs/questions.pdf",
+    "archive": "practical data.zip",
+    "role": "questions"
+  },
+  {
+    "id": "d837a385525733bf92a44dffe01150d9eb340fe7cc7ffb63893c6ffd80d5abf1",
+    "name": "PRACTICAL HISTO 1.pdf",
+    "pages": 84,
+    "size": 10293357,
+    "href": "/course/pdfs/reference.pdf",
+    "archive": "practical data.zip",
+    "role": "reference"
+  },
+  {
+    "id": "84597e0f9468ec2a67085c4b266d862c3ce375a5e7de67c203f938aea44b170c",
+    "name": "oral sheet ansewred.pdf",
+    "pages": 7,
+    "size": 279455,
+    "href": "/course/pdfs/oral-key.pdf",
+    "archive": "practical data.zip",
+    "role": "oral-key"
+  },
+  {
+    "id": "b373ec2b085eeaea858bf90d44e2167e4d44f89cb7ab22879d3b1b0191faafe7",
+    "name": "oral_sheet_No_Answers.pdf",
+    "pages": 6,
+    "size": 74853,
+    "href": "/course/pdfs/oral-sheet.pdf",
+    "archive": "practical data.zip",
+    "role": "oral-sheet"
+  }
+]

@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.checks/
+.course-input/
+test-results/
+playwright-report/
+*.log
+/histology-practical-exam-application.zip

@@ -1,0 +1,1457 @@
+{
+  "archive": "practical data.zip",
+  "images": [
+    {
+      "image": "identification-01a",
+      "pdf": "practical photos of the cells .pdf",
+      "sha256": "e616eed8808b0fec56a421626bccfc1215179bd350a88587038cdf0c2011f480",
+      "page": 1,
+      "width": 1445,
+      "height": 1055,
+      "crop": [
+        46,
+        98,
+        168,
+        187
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "identification-01b",
+      "pdf": "practical photos of the cells .pdf",
+      "sha256": "e616eed8808b0fec56a421626bccfc1215179bd350a88587038cdf0c2011f480",
+      "page": 1,
+      "width": 1138,
+      "height": 1031,
+      "crop": [
+        234,
+        103,
+        330,
+        190
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "identification-02",
+      "pdf": "practical photos of the cells .pdf",
+      "sha256": "e616eed8808b0fec56a421626bccfc1215179bd350a88587038cdf0c2011f480",
+      "page": 2,
+      "width": 1800,
+      "height": 1308,
+      "crop": [
+        486,
+        58,
+        713,
+        223
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "identification-03",
+      "pdf": "PRACTICAL HISTO 1.pdf",
+      "sha256": "d837a385525733bf92a44dffe01150d9eb340fe7cc7ffb63893c6ffd80d5abf1",
+      "page": 4,
+      "width": 1194,
+      "height": 1036,
+      "crop": null,
+      "method": "matching reference image field"
+    },
+    {
+      "image": "identification-04",
+      "pdf": "practical photos of the cells .pdf",
+      "sha256": "e616eed8808b0fec56a421626bccfc1215179bd350a88587038cdf0c2011f480",
+      "page": 4,
+      "width": 1800,
+      "height": 858,
+      "crop": [
+        79,
+        380,
+        337,
+        503
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "identification-05",
+      "pdf": "practical photos of the cells .pdf",
+      "sha256": "e616eed8808b0fec56a421626bccfc1215179bd350a88587038cdf0c2011f480",
+      "page": 5,
+      "width": 1800,
+      "height": 892,
+      "crop": [
+        462,
+        375,
+        734,
+        510
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "identification-06",
+      "pdf": "practical photos of the cells .pdf",
+      "sha256": "e616eed8808b0fec56a421626bccfc1215179bd350a88587038cdf0c2011f480",
+      "page": 6,
+      "width": 1800,
+      "height": 1296,
+      "crop": [
+        893,
+        360,
+        1129,
+        530
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "identification-07",
+      "pdf": "practical photos of the cells .pdf",
+      "sha256": "e616eed8808b0fec56a421626bccfc1215179bd350a88587038cdf0c2011f480",
+      "page": 7,
+      "width": 1800,
+      "height": 1350,
+      "crop": [
+        80,
+        625,
+        304,
+        793
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "identification-08",
+      "pdf": "practical photos of the cells .pdf",
+      "sha256": "e616eed8808b0fec56a421626bccfc1215179bd350a88587038cdf0c2011f480",
+      "page": 8,
+      "width": 1800,
+      "height": 1447,
+      "crop": [
+        511,
+        647,
+        709,
+        806
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "identification-09",
+      "pdf": "practical photos of the cells .pdf",
+      "sha256": "e616eed8808b0fec56a421626bccfc1215179bd350a88587038cdf0c2011f480",
+      "page": 9,
+      "width": 1800,
+      "height": 1325,
+      "crop": [
+        903,
+        634,
+        1096,
+        776
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "identification-10",
+      "pdf": "practical photos of the cells .pdf",
+      "sha256": "e616eed8808b0fec56a421626bccfc1215179bd350a88587038cdf0c2011f480",
+      "page": 10,
+      "width": 1794,
+      "height": 1600,
+      "crop": [
+        96,
+        923,
+        270,
+        1078
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "identification-11",
+      "pdf": "practical photos of the cells .pdf",
+      "sha256": "e616eed8808b0fec56a421626bccfc1215179bd350a88587038cdf0c2011f480",
+      "page": 11,
+      "width": 1022,
+      "height": 1600,
+      "crop": [
+        556,
+        927,
+        650,
+        1074
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "identification-12",
+      "pdf": "practical photos of the cells .pdf",
+      "sha256": "e616eed8808b0fec56a421626bccfc1215179bd350a88587038cdf0c2011f480",
+      "page": 12,
+      "width": 1800,
+      "height": 1355,
+      "crop": [
+        921,
+        948,
+        1103,
+        1085
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "identification-13",
+      "pdf": "practical photos of the cells .pdf",
+      "sha256": "e616eed8808b0fec56a421626bccfc1215179bd350a88587038cdf0c2011f480",
+      "page": 13,
+      "width": 1191,
+      "height": 1600,
+      "crop": [
+        123,
+        41,
+        285,
+        259
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "identification-14",
+      "pdf": "practical photos of the cells .pdf",
+      "sha256": "e616eed8808b0fec56a421626bccfc1215179bd350a88587038cdf0c2011f480",
+      "page": 14,
+      "width": 1800,
+      "height": 1078,
+      "crop": [
+        472,
+        74,
+        704,
+        213
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "identification-15",
+      "pdf": "practical photos of the cells .pdf",
+      "sha256": "e616eed8808b0fec56a421626bccfc1215179bd350a88587038cdf0c2011f480",
+      "page": 15,
+      "width": 1800,
+      "height": 1339,
+      "crop": [
+        891,
+        58,
+        1125,
+        232
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "identification-16",
+      "pdf": "practical photos of the cells .pdf",
+      "sha256": "e616eed8808b0fec56a421626bccfc1215179bd350a88587038cdf0c2011f480",
+      "page": 16,
+      "width": 1800,
+      "height": 747,
+      "crop": [
+        73,
+        390,
+        333,
+        498
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "identification-17",
+      "pdf": "PRACTICAL HISTO 1.pdf",
+      "sha256": "d837a385525733bf92a44dffe01150d9eb340fe7cc7ffb63893c6ffd80d5abf1",
+      "page": 12,
+      "width": 1409,
+      "height": 582,
+      "crop": null,
+      "method": "matching reference image field"
+    },
+    {
+      "image": "identification-18",
+      "pdf": "practical photos of the cells .pdf",
+      "sha256": "e616eed8808b0fec56a421626bccfc1215179bd350a88587038cdf0c2011f480",
+      "page": 18,
+      "width": 1800,
+      "height": 1151,
+      "crop": [
+        911,
+        414,
+        1072,
+        517
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "identification-19",
+      "pdf": "PRACTICAL HISTO 1.pdf",
+      "sha256": "d837a385525733bf92a44dffe01150d9eb340fe7cc7ffb63893c6ffd80d5abf1",
+      "page": 13,
+      "width": 1385,
+      "height": 760,
+      "crop": null,
+      "method": "matching reference image field"
+    },
+    {
+      "image": "identification-20",
+      "pdf": "PRACTICAL HISTO 1.pdf",
+      "sha256": "d837a385525733bf92a44dffe01150d9eb340fe7cc7ffb63893c6ffd80d5abf1",
+      "page": 14,
+      "width": 1191,
+      "height": 953,
+      "crop": null,
+      "method": "matching reference image field"
+    },
+    {
+      "image": "identification-21",
+      "pdf": "PRACTICAL HISTO 1.pdf",
+      "sha256": "d837a385525733bf92a44dffe01150d9eb340fe7cc7ffb63893c6ffd80d5abf1",
+      "page": 15,
+      "width": 967,
+      "height": 998,
+      "crop": null,
+      "method": "matching reference image field"
+    },
+    {
+      "image": "identification-22",
+      "pdf": "PRACTICAL HISTO 1.pdf",
+      "sha256": "d837a385525733bf92a44dffe01150d9eb340fe7cc7ffb63893c6ffd80d5abf1",
+      "page": 16,
+      "width": 1049,
+      "height": 1025,
+      "crop": null,
+      "method": "matching reference image field"
+    },
+    {
+      "image": "identification-23",
+      "pdf": "PRACTICAL HISTO 1.pdf",
+      "sha256": "d837a385525733bf92a44dffe01150d9eb340fe7cc7ffb63893c6ffd80d5abf1",
+      "page": 17,
+      "width": 829,
+      "height": 1040,
+      "crop": null,
+      "method": "matching reference image field"
+    },
+    {
+      "image": "identification-24",
+      "pdf": "practical photos of the cells .pdf",
+      "sha256": "e616eed8808b0fec56a421626bccfc1215179bd350a88587038cdf0c2011f480",
+      "page": 24,
+      "width": 1800,
+      "height": 898,
+      "crop": [
+        856,
+        950,
+        1149,
+        1096
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "identification-25",
+      "pdf": "PRACTICAL HISTO 1.pdf",
+      "sha256": "d837a385525733bf92a44dffe01150d9eb340fe7cc7ffb63893c6ffd80d5abf1",
+      "page": 19,
+      "width": 903,
+      "height": 793,
+      "crop": null,
+      "method": "matching reference image field"
+    },
+    {
+      "image": "identification-26",
+      "pdf": "practical photos of the cells .pdf",
+      "sha256": "e616eed8808b0fec56a421626bccfc1215179bd350a88587038cdf0c2011f480",
+      "page": 26,
+      "width": 1800,
+      "height": 1178,
+      "crop": [
+        495,
+        69,
+        723,
+        218
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "identification-27",
+      "pdf": "practical photos of the cells .pdf",
+      "sha256": "e616eed8808b0fec56a421626bccfc1215179bd350a88587038cdf0c2011f480",
+      "page": 27,
+      "width": 1800,
+      "height": 1305,
+      "crop": [
+        864,
+        48,
+        1130,
+        241
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "identification-28",
+      "pdf": "practical photos of the cells .pdf",
+      "sha256": "e616eed8808b0fec56a421626bccfc1215179bd350a88587038cdf0c2011f480",
+      "page": 28,
+      "width": 1800,
+      "height": 1228,
+      "crop": [
+        65,
+        331,
+        332,
+        513
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "identification-29",
+      "pdf": "practical photos of the cells .pdf",
+      "sha256": "e616eed8808b0fec56a421626bccfc1215179bd350a88587038cdf0c2011f480",
+      "page": 29,
+      "width": 1800,
+      "height": 1169,
+      "crop": [
+        439,
+        328,
+        775,
+        546
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "identification-30",
+      "pdf": "practical photos of the cells .pdf",
+      "sha256": "e616eed8808b0fec56a421626bccfc1215179bd350a88587038cdf0c2011f480",
+      "page": 30,
+      "width": 1800,
+      "height": 1381,
+      "crop": [
+        884,
+        331,
+        1122,
+        514
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "identification-31",
+      "pdf": "practical photos of the cells .pdf",
+      "sha256": "e616eed8808b0fec56a421626bccfc1215179bd350a88587038cdf0c2011f480",
+      "page": 31,
+      "width": 1800,
+      "height": 1348,
+      "crop": [
+        87,
+        638,
+        298,
+        796
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "identification-32",
+      "pdf": "practical photos of the cells .pdf",
+      "sha256": "e616eed8808b0fec56a421626bccfc1215179bd350a88587038cdf0c2011f480",
+      "page": 32,
+      "width": 1800,
+      "height": 1150,
+      "crop": [
+        478,
+        642,
+        738,
+        808
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "identification-33",
+      "pdf": "practical photos of the cells .pdf",
+      "sha256": "e616eed8808b0fec56a421626bccfc1215179bd350a88587038cdf0c2011f480",
+      "page": 33,
+      "width": 1800,
+      "height": 1098,
+      "crop": [
+        856,
+        641,
+        1168,
+        831
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "identification-34",
+      "pdf": "practical photos of the cells .pdf",
+      "sha256": "e616eed8808b0fec56a421626bccfc1215179bd350a88587038cdf0c2011f480",
+      "page": 34,
+      "width": 1800,
+      "height": 1188,
+      "crop": [
+        72,
+        931,
+        319,
+        1094
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "identification-35",
+      "pdf": "practical photos of the cells .pdf",
+      "sha256": "e616eed8808b0fec56a421626bccfc1215179bd350a88587038cdf0c2011f480",
+      "page": 35,
+      "width": 1800,
+      "height": 1188,
+      "crop": [
+        444,
+        901,
+        770,
+        1116
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "identification-36",
+      "pdf": "practical photos of the cells .pdf",
+      "sha256": "e616eed8808b0fec56a421626bccfc1215179bd350a88587038cdf0c2011f480",
+      "page": 36,
+      "width": 1800,
+      "height": 1303,
+      "crop": [
+        871,
+        900,
+        1139,
+        1094
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "identification-37",
+      "pdf": "practical photos of the cells .pdf",
+      "sha256": "e616eed8808b0fec56a421626bccfc1215179bd350a88587038cdf0c2011f480",
+      "page": 37,
+      "width": 1151,
+      "height": 1600,
+      "crop": [
+        132,
+        62,
+        252,
+        229
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "identification-38",
+      "pdf": "practical photos of the cells .pdf",
+      "sha256": "e616eed8808b0fec56a421626bccfc1215179bd350a88587038cdf0c2011f480",
+      "page": 38,
+      "width": 1199,
+      "height": 1600,
+      "crop": [
+        539,
+        65,
+        662,
+        229
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "identification-39",
+      "pdf": "practical photos of the cells .pdf",
+      "sha256": "e616eed8808b0fec56a421626bccfc1215179bd350a88587038cdf0c2011f480",
+      "page": 39,
+      "width": 1800,
+      "height": 1167,
+      "crop": [
+        864,
+        55,
+        1143,
+        236
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "identification-40",
+      "pdf": "practical photos of the cells .pdf",
+      "sha256": "e616eed8808b0fec56a421626bccfc1215179bd350a88587038cdf0c2011f480",
+      "page": 40,
+      "width": 1800,
+      "height": 1134,
+      "crop": [
+        49,
+        333,
+        354,
+        525
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "identification-41",
+      "pdf": "PRACTICAL HISTO 1.pdf",
+      "sha256": "d837a385525733bf92a44dffe01150d9eb340fe7cc7ffb63893c6ffd80d5abf1",
+      "page": 31,
+      "width": 1281,
+      "height": 953,
+      "crop": null,
+      "method": "matching reference image field"
+    },
+    {
+      "image": "identification-42",
+      "pdf": "practical photos of the cells .pdf",
+      "sha256": "e616eed8808b0fec56a421626bccfc1215179bd350a88587038cdf0c2011f480",
+      "page": 42,
+      "width": 1800,
+      "height": 1329,
+      "crop": [
+        881,
+        346,
+        1129,
+        529
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "identification-43",
+      "pdf": "practical photos of the cells .pdf",
+      "sha256": "e616eed8808b0fec56a421626bccfc1215179bd350a88587038cdf0c2011f480",
+      "page": 43,
+      "width": 1800,
+      "height": 1173,
+      "crop": [
+        43,
+        626,
+        333,
+        815
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "identification-44",
+      "pdf": "practical photos of the cells .pdf",
+      "sha256": "e616eed8808b0fec56a421626bccfc1215179bd350a88587038cdf0c2011f480",
+      "page": 44,
+      "width": 1800,
+      "height": 1414,
+      "crop": [
+        474,
+        610,
+        746,
+        824
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "identification-45",
+      "pdf": "practical photos of the cells .pdf",
+      "sha256": "e616eed8808b0fec56a421626bccfc1215179bd350a88587038cdf0c2011f480",
+      "page": 45,
+      "width": 1774,
+      "height": 1600,
+      "crop": [
+        901,
+        624,
+        1127,
+        828
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "identification-46",
+      "pdf": "practical photos of the cells .pdf",
+      "sha256": "e616eed8808b0fec56a421626bccfc1215179bd350a88587038cdf0c2011f480",
+      "page": 46,
+      "width": 1800,
+      "height": 1540,
+      "crop": [
+        103,
+        923,
+        288,
+        1081
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "identification-47",
+      "pdf": "practical photos of the cells .pdf",
+      "sha256": "e616eed8808b0fec56a421626bccfc1215179bd350a88587038cdf0c2011f480",
+      "page": 47,
+      "width": 1800,
+      "height": 1171,
+      "crop": [
+        490,
+        929,
+        722,
+        1080
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "identification-48",
+      "pdf": "practical photos of the cells .pdf",
+      "sha256": "e616eed8808b0fec56a421626bccfc1215179bd350a88587038cdf0c2011f480",
+      "page": 48,
+      "width": 1750,
+      "height": 1600,
+      "crop": [
+        898,
+        902,
+        1105,
+        1091
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "identification-49",
+      "pdf": "practical photos of the cells .pdf",
+      "sha256": "e616eed8808b0fec56a421626bccfc1215179bd350a88587038cdf0c2011f480",
+      "page": 49,
+      "width": 1326,
+      "height": 1600,
+      "crop": [
+        122,
+        77,
+        262,
+        246
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "identification-50",
+      "pdf": "PRACTICAL HISTO 1.pdf",
+      "sha256": "d837a385525733bf92a44dffe01150d9eb340fe7cc7ffb63893c6ffd80d5abf1",
+      "page": 38,
+      "width": 1278,
+      "height": 902,
+      "crop": null,
+      "method": "matching reference image field"
+    },
+    {
+      "image": "identification-51",
+      "pdf": "practical photos of the cells .pdf",
+      "sha256": "e616eed8808b0fec56a421626bccfc1215179bd350a88587038cdf0c2011f480",
+      "page": 51,
+      "width": 1800,
+      "height": 1279,
+      "crop": [
+        858,
+        41,
+        1168,
+        261
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "identification-52",
+      "pdf": "practical photos of the cells .pdf",
+      "sha256": "e616eed8808b0fec56a421626bccfc1215179bd350a88587038cdf0c2011f480",
+      "page": 52,
+      "width": 1800,
+      "height": 1463,
+      "crop": [
+        85,
+        345,
+        316,
+        533
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "identification-53",
+      "pdf": "practical photos of the cells .pdf",
+      "sha256": "e616eed8808b0fec56a421626bccfc1215179bd350a88587038cdf0c2011f480",
+      "page": 53,
+      "width": 1800,
+      "height": 1317,
+      "crop": [
+        479,
+        336,
+        725,
+        516
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "identification-54",
+      "pdf": "practical photos of the cells .pdf",
+      "sha256": "e616eed8808b0fec56a421626bccfc1215179bd350a88587038cdf0c2011f480",
+      "page": 54,
+      "width": 1800,
+      "height": 1300,
+      "crop": [
+        903,
+        353,
+        1126,
+        514
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "identification-55",
+      "pdf": "practical photos of the cells .pdf",
+      "sha256": "e616eed8808b0fec56a421626bccfc1215179bd350a88587038cdf0c2011f480",
+      "page": 55,
+      "width": 1800,
+      "height": 1158,
+      "crop": [
+        93,
+        644,
+        320,
+        790
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "identification-56",
+      "pdf": "practical photos of the cells .pdf",
+      "sha256": "e616eed8808b0fec56a421626bccfc1215179bd350a88587038cdf0c2011f480",
+      "page": 56,
+      "width": 1374,
+      "height": 1600,
+      "crop": [
+        540,
+        634,
+        691,
+        810
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "identification-57",
+      "pdf": "practical photos of the cells .pdf",
+      "sha256": "e616eed8808b0fec56a421626bccfc1215179bd350a88587038cdf0c2011f480",
+      "page": 57,
+      "width": 1800,
+      "height": 1159,
+      "crop": [
+        873,
+        628,
+        1146,
+        804
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "identification-58",
+      "pdf": "practical photos of the cells .pdf",
+      "sha256": "e616eed8808b0fec56a421626bccfc1215179bd350a88587038cdf0c2011f480",
+      "page": 58,
+      "width": 1800,
+      "height": 1131,
+      "crop": [
+        65,
+        913,
+        331,
+        1080
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "identification-59",
+      "pdf": "practical photos of the cells .pdf",
+      "sha256": "e616eed8808b0fec56a421626bccfc1215179bd350a88587038cdf0c2011f480",
+      "page": 59,
+      "width": 1800,
+      "height": 1102,
+      "crop": [
+        478,
+        918,
+        746,
+        1082
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "identification-60",
+      "pdf": "practical photos of the cells .pdf",
+      "sha256": "e616eed8808b0fec56a421626bccfc1215179bd350a88587038cdf0c2011f480",
+      "page": 60,
+      "width": 1800,
+      "height": 1118,
+      "crop": [
+        872,
+        926,
+        1138,
+        1091
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "photo-question-01",
+      "pdf": "practical cells exam questions .pdf",
+      "sha256": "b41761f05d5ac964c9181de5902f2d6dae515033cecc8fef6a8ca370f6f7936f",
+      "page": 1,
+      "width": 1800,
+      "height": 780,
+      "crop": [
+        71,
+        44,
+        325,
+        154
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "photo-question-02",
+      "pdf": "practical cells exam questions .pdf",
+      "sha256": "b41761f05d5ac964c9181de5902f2d6dae515033cecc8fef6a8ca370f6f7936f",
+      "page": 2,
+      "width": 1800,
+      "height": 1217,
+      "crop": [
+        490,
+        40,
+        713,
+        191
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "photo-question-03",
+      "pdf": "practical cells exam questions .pdf",
+      "sha256": "b41761f05d5ac964c9181de5902f2d6dae515033cecc8fef6a8ca370f6f7936f",
+      "page": 3,
+      "width": 1800,
+      "height": 1233,
+      "crop": [
+        888,
+        18,
+        1122,
+        178
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "photo-question-04",
+      "pdf": "practical cells exam questions .pdf",
+      "sha256": "b41761f05d5ac964c9181de5902f2d6dae515033cecc8fef6a8ca370f6f7936f",
+      "page": 4,
+      "width": 1800,
+      "height": 1032,
+      "crop": [
+        52,
+        300,
+        347,
+        469
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "photo-question-05",
+      "pdf": "practical cells exam questions .pdf",
+      "sha256": "b41761f05d5ac964c9181de5902f2d6dae515033cecc8fef6a8ca370f6f7936f",
+      "page": 5,
+      "width": 1800,
+      "height": 1182,
+      "crop": [
+        482,
+        303,
+        744,
+        475
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "photo-question-07",
+      "pdf": "practical cells exam questions .pdf",
+      "sha256": "b41761f05d5ac964c9181de5902f2d6dae515033cecc8fef6a8ca370f6f7936f",
+      "page": 7,
+      "width": 1800,
+      "height": 805,
+      "crop": [
+        67,
+        603,
+        342,
+        726
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "photo-question-08",
+      "pdf": "practical cells exam questions .pdf",
+      "sha256": "b41761f05d5ac964c9181de5902f2d6dae515033cecc8fef6a8ca370f6f7936f",
+      "page": 8,
+      "width": 1800,
+      "height": 1069,
+      "crop": [
+        465,
+        603,
+        738,
+        765
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "photo-question-09",
+      "pdf": "practical cells exam questions .pdf",
+      "sha256": "b41761f05d5ac964c9181de5902f2d6dae515033cecc8fef6a8ca370f6f7936f",
+      "page": 9,
+      "width": 1800,
+      "height": 851,
+      "crop": [
+        859,
+        601,
+        1149,
+        738
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "photo-question-10",
+      "pdf": "practical cells exam questions .pdf",
+      "sha256": "b41761f05d5ac964c9181de5902f2d6dae515033cecc8fef6a8ca370f6f7936f",
+      "page": 10,
+      "width": 1800,
+      "height": 952,
+      "crop": [
+        53,
+        890,
+        339,
+        1041
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "photo-question-11",
+      "pdf": "practical cells exam questions .pdf",
+      "sha256": "b41761f05d5ac964c9181de5902f2d6dae515033cecc8fef6a8ca370f6f7936f",
+      "page": 11,
+      "width": 1800,
+      "height": 1166,
+      "crop": [
+        474,
+        875,
+        732,
+        1042
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "photo-question-12",
+      "pdf": "practical cells exam questions .pdf",
+      "sha256": "b41761f05d5ac964c9181de5902f2d6dae515033cecc8fef6a8ca370f6f7936f",
+      "page": 12,
+      "width": 1800,
+      "height": 1004,
+      "crop": [
+        874,
+        888,
+        1148,
+        1041
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "photo-question-14",
+      "pdf": "practical cells exam questions .pdf",
+      "sha256": "b41761f05d5ac964c9181de5902f2d6dae515033cecc8fef6a8ca370f6f7936f",
+      "page": 14,
+      "width": 1800,
+      "height": 1475,
+      "crop": [
+        495,
+        24,
+        700,
+        192
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "photo-question-15",
+      "pdf": "practical cells exam questions .pdf",
+      "sha256": "b41761f05d5ac964c9181de5902f2d6dae515033cecc8fef6a8ca370f6f7936f",
+      "page": 15,
+      "width": 1800,
+      "height": 1156,
+      "crop": [
+        870,
+        21,
+        1121,
+        182
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "photo-question-16",
+      "pdf": "practical cells exam questions .pdf",
+      "sha256": "b41761f05d5ac964c9181de5902f2d6dae515033cecc8fef6a8ca370f6f7936f",
+      "page": 16,
+      "width": 1800,
+      "height": 1175,
+      "crop": [
+        80,
+        309,
+        313,
+        461
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "photo-question-17",
+      "pdf": "practical cells exam questions .pdf",
+      "sha256": "b41761f05d5ac964c9181de5902f2d6dae515033cecc8fef6a8ca370f6f7936f",
+      "page": 17,
+      "width": 1800,
+      "height": 1035,
+      "crop": [
+        495,
+        312,
+        730,
+        447
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "photo-question-18",
+      "pdf": "practical cells exam questions .pdf",
+      "sha256": "b41761f05d5ac964c9181de5902f2d6dae515033cecc8fef6a8ca370f6f7936f",
+      "page": 18,
+      "width": 1800,
+      "height": 1161,
+      "crop": [
+        888,
+        312,
+        1133,
+        470
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "photo-question-20",
+      "pdf": "practical cells exam questions .pdf",
+      "sha256": "b41761f05d5ac964c9181de5902f2d6dae515033cecc8fef6a8ca370f6f7936f",
+      "page": 20,
+      "width": 1800,
+      "height": 1286,
+      "crop": [
+        493,
+        601,
+        721,
+        764
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "photo-question-21",
+      "pdf": "practical cells exam questions .pdf",
+      "sha256": "b41761f05d5ac964c9181de5902f2d6dae515033cecc8fef6a8ca370f6f7936f",
+      "page": 21,
+      "width": 1800,
+      "height": 1110,
+      "crop": [
+        883,
+        619,
+        1139,
+        777
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "photo-question-22",
+      "pdf": "practical cells exam questions .pdf",
+      "sha256": "b41761f05d5ac964c9181de5902f2d6dae515033cecc8fef6a8ca370f6f7936f",
+      "page": 22,
+      "width": 1800,
+      "height": 1117,
+      "crop": [
+        54,
+        885,
+        334,
+        1059
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "photo-question-23",
+      "pdf": "practical cells exam questions .pdf",
+      "sha256": "b41761f05d5ac964c9181de5902f2d6dae515033cecc8fef6a8ca370f6f7936f",
+      "page": 23,
+      "width": 1800,
+      "height": 1124,
+      "crop": [
+        474,
+        893,
+        733,
+        1055
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "photo-question-25",
+      "pdf": "practical cells exam questions .pdf",
+      "sha256": "b41761f05d5ac964c9181de5902f2d6dae515033cecc8fef6a8ca370f6f7936f",
+      "page": 25,
+      "width": 1800,
+      "height": 1158,
+      "crop": [
+        75,
+        24,
+        325,
+        185
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "photo-question-26",
+      "pdf": "practical cells exam questions .pdf",
+      "sha256": "b41761f05d5ac964c9181de5902f2d6dae515033cecc8fef6a8ca370f6f7936f",
+      "page": 26,
+      "width": 1800,
+      "height": 1106,
+      "crop": [
+        487,
+        25,
+        741,
+        181
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "photo-question-27",
+      "pdf": "practical cells exam questions .pdf",
+      "sha256": "b41761f05d5ac964c9181de5902f2d6dae515033cecc8fef6a8ca370f6f7936f",
+      "page": 27,
+      "width": 1800,
+      "height": 1038,
+      "crop": [
+        872,
+        14,
+        1165,
+        183
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "photo-question-28",
+      "pdf": "practical cells exam questions .pdf",
+      "sha256": "b41761f05d5ac964c9181de5902f2d6dae515033cecc8fef6a8ca370f6f7936f",
+      "page": 28,
+      "width": 1800,
+      "height": 1136,
+      "crop": [
+        71,
+        316,
+        331,
+        480
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "photo-question-29",
+      "pdf": "practical cells exam questions .pdf",
+      "sha256": "b41761f05d5ac964c9181de5902f2d6dae515033cecc8fef6a8ca370f6f7936f",
+      "page": 29,
+      "width": 1800,
+      "height": 1017,
+      "crop": [
+        465,
+        318,
+        752,
+        480
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "photo-question-31",
+      "pdf": "practical cells exam questions .pdf",
+      "sha256": "b41761f05d5ac964c9181de5902f2d6dae515033cecc8fef6a8ca370f6f7936f",
+      "page": 31,
+      "width": 1800,
+      "height": 1478,
+      "crop": [
+        101,
+        620,
+        269,
+        758
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "photo-question-32",
+      "pdf": "practical cells exam questions .pdf",
+      "sha256": "b41761f05d5ac964c9181de5902f2d6dae515033cecc8fef6a8ca370f6f7936f",
+      "page": 32,
+      "width": 1800,
+      "height": 1344,
+      "crop": [
+        529,
+        617,
+        695,
+        741
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "photo-question-33",
+      "pdf": "practical cells exam questions .pdf",
+      "sha256": "b41761f05d5ac964c9181de5902f2d6dae515033cecc8fef6a8ca370f6f7936f",
+      "page": 33,
+      "width": 1800,
+      "height": 1260,
+      "crop": [
+        934,
+        618,
+        1104,
+        737
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "photo-question-34",
+      "pdf": "practical cells exam questions .pdf",
+      "sha256": "b41761f05d5ac964c9181de5902f2d6dae515033cecc8fef6a8ca370f6f7936f",
+      "page": 34,
+      "width": 1800,
+      "height": 1251,
+      "crop": [
+        110,
+        900,
+        281,
+        1019
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "photo-question-35",
+      "pdf": "practical cells exam questions .pdf",
+      "sha256": "b41761f05d5ac964c9181de5902f2d6dae515033cecc8fef6a8ca370f6f7936f",
+      "page": 35,
+      "width": 1800,
+      "height": 1316,
+      "crop": [
+        484,
+        884,
+        714,
+        1052
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "photo-question-36",
+      "pdf": "practical cells exam questions .pdf",
+      "sha256": "b41761f05d5ac964c9181de5902f2d6dae515033cecc8fef6a8ca370f6f7936f",
+      "page": 36,
+      "width": 1800,
+      "height": 1494,
+      "crop": [
+        927,
+        891,
+        1103,
+        1037
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "photo-question-38",
+      "pdf": "practical cells exam questions .pdf",
+      "sha256": "b41761f05d5ac964c9181de5902f2d6dae515033cecc8fef6a8ca370f6f7936f",
+      "page": 38,
+      "width": 1800,
+      "height": 1192,
+      "crop": [
+        511,
+        43,
+        703,
+        170
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "photo-question-39",
+      "pdf": "practical cells exam questions .pdf",
+      "sha256": "b41761f05d5ac964c9181de5902f2d6dae515033cecc8fef6a8ca370f6f7936f",
+      "page": 39,
+      "width": 1800,
+      "height": 1449,
+      "crop": [
+        909,
+        12,
+        1129,
+        189
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "photo-question-41",
+      "pdf": "practical cells exam questions .pdf",
+      "sha256": "b41761f05d5ac964c9181de5902f2d6dae515033cecc8fef6a8ca370f6f7936f",
+      "page": 41,
+      "width": 1747,
+      "height": 1600,
+      "crop": [
+        505,
+        317,
+        684,
+        481
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "photo-question-42",
+      "pdf": "practical cells exam questions .pdf",
+      "sha256": "b41761f05d5ac964c9181de5902f2d6dae515033cecc8fef6a8ca370f6f7936f",
+      "page": 42,
+      "width": 1800,
+      "height": 1045,
+      "crop": [
+        861,
+        294,
+        1178,
+        478
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "photo-question-44",
+      "pdf": "practical cells exam questions .pdf",
+      "sha256": "b41761f05d5ac964c9181de5902f2d6dae515033cecc8fef6a8ca370f6f7936f",
+      "page": 44,
+      "width": 1800,
+      "height": 1017,
+      "crop": [
+        471,
+        597,
+        740,
+        749
+      ],
+      "method": "upright original scan crop"
+    },
+    {
+      "image": "photo-question-45",
+      "pdf": "practical cells exam questions .pdf",
+      "sha256": "b41761f05d5ac964c9181de5902f2d6dae515033cecc8fef6a8ca370f6f7936f",
+      "page": 45,
+      "width": 1443,
+      "height": 1600,
+      "crop": [
+        949,
+        608,
+        1098,
+        773
+      ],
+      "method": "upright original scan crop"
+    }
+  ],
+  "referenceQuestionMatches": {
+    "2": 47,
+    "3": 48,
+    "4": 49,
+    "5": 50,
+    "7": 52,
+    "8": 53,
+    "9": 54,
+    "10": 55,
+    "11": 56,
+    "12": 57,
+    "14": 59,
+    "16": 60,
+    "17": 61,
+    "18": 62,
+    "21": 64,
+    "22": 65,
+    "23": 66,
+    "25": 68,
+    "27": 69,
+    "28": 70,
+    "31": 72,
+    "32": 73,
+    "33": 74,
+    "34": 75,
+    "38": 77,
+    "39": 78,
+    "41": 80,
+    "42": 81,
+    "44": 83,
+    "45": 84
+  }
+}
