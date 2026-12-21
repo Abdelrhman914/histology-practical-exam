@@ -6,9 +6,10 @@ import type { ExamItem, ExamKind, Result } from '../src/data'
 import type { SourceDoc } from '../src/courseFiles'
 import {
   availableLengths,
+  gradeTyped,
   groupStations,
-  selectExam,
   makeResult,
+  selectExam,
   type ExamSession,
   type Learning,
 } from '../src/examEngine'
@@ -28,6 +29,12 @@ test('all practical question photos and thumbnails are present', () => {
         existsSync(join('public', item.thumbnail.replace(/^\/+/, ''))),
     ),
   ).toBeTruthy()
+})
+test('typed answers ignore letter case and spaces but still require correct spelling', () => {
+  const item = bank.find((question) => question.id === 'identification-02')!
+  expect(gradeTyped(item, 'emofheterochromaticnucleus').correct).toBeTruthy()
+  expect(gradeTyped(item, '  EM OF HETEROCHROMATIC   NUCLEUS  ').correct).toBeTruthy()
+  expect(gradeTyped(item, 'EM of Heterochromatic nucelus').correct).toBeFalsy()
 })
 const nav = (p: Page, name: string) =>
   p.getByRole('navigation').getByRole('button', { name, exact: true }).click()

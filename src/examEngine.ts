@@ -1,6 +1,6 @@
 import {
   kindNames,
-  normalize,
+  normalizeAnswer,
   readLocal,
   writeLocal,
   type ExamItem,
@@ -207,7 +207,7 @@ export function gradeTyped(item: ExamItem, raw: string, timedOut = false): Respo
       !item.ungraded &&
       !!given &&
       [item.answer, ...(item.acceptedAnswers || [])].some(
-        (label) => normalize(label) === normalize(given),
+        (label) => normalizeAnswer(label) === normalizeAnswer(given),
       ),
     timedOut,
     ungraded: !!item.ungraded,

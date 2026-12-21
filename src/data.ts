@@ -81,6 +81,7 @@ export const normalize = (value: string) =>
     .replace(/[\u2018\u2019]/g, "'")
     .replace(/\s+/g, ' ')
     .toLowerCase()
+export const normalizeAnswer = (value: string) => normalize(value).replace(/\s/g, '')
 export const twoDigits = (value: number) => String(value).padStart(2, '0')
 export function getBank(items: ExamItem[], kind: ExamKind) {
   const filtered = items.filter((item) => item.kind === kind)
