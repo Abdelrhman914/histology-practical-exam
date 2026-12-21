@@ -1,5 +1,6 @@
 import { test, expect, type Page } from '@playwright/test'
-import { readFileSync } from 'node:fs'
+import { existsSync, readFileSync } from 'node:fs'
+import { join } from 'node:path'
 import { zipSync } from 'fflate'
 import type { ExamItem, ExamKind, Result } from '../src/data'
 import type { SourceDoc } from '../src/courseFiles'
@@ -16,6 +17,18 @@ const sources = JSON.parse(readFileSync('src/course/sources.json', 'utf8')) as S
 const byId = new Map(bank.map((i) => [i.id, i]))
 const base = process.env.TEST_BASE_URL || 'http://127.0.0.1:5173'
 test.use({ viewport: { width: 1440, height: 900 }, reducedMotion: 'reduce' })
+test('all practical question photos and thumbnails are present', () => {
+  const questions = bank.filter((item) => item.kind === 'questions')
+  expect(
+    questions.every(
+      (item) =>
+        !!item.image &&
+        !!item.thumbnail &&
+        existsSync(join('public', item.image.replace(/^\/+/, ''))) &&
+        existsSync(join('public', item.thumbnail.replace(/^\/+/, ''))),
+    ),
+  ).toBeTruthy()
+})
 const nav = (p: Page, name: string) =>
   p.getByRole('navigation').getByRole('button', { name, exact: true }).click()
 const state = (p: Page, kind: ExamKind) =>
