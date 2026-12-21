@@ -86,6 +86,9 @@ test('setup waits for Start, enforces the count, and reports typed right and wro
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Exam results')
   await expect(page.locator('.review-score h3')).toHaveText('1 / 2')
   await expect(page.locator('.review-row')).toHaveCount(2)
+  await expect.poll(() =>
+    page.locator('.review-thumb').first().evaluate((image: HTMLImageElement) => image.naturalWidth),
+  ).toBeGreaterThan(0)
   await page.getByRole('button', { name: 'Wrong 1', exact: true }).click()
   await expect(page.locator('.review-row')).toHaveCount(1)
   await expect(page.locator('.review-content .answer-line.expected')).toContainText('Course key')
