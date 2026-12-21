@@ -54,3 +54,7 @@ The React entry point is `src/App.tsx`. Run `npm run preview` for the production
 The `Deploy to GitHub Pages` workflow builds the app and publishes it whenever a commit is pushed to `main`. In the repository's **Settings → Pages**, select **GitHub Actions** as the build and deployment source. After the workflow completes, the site is available at `https://<owner>.github.io/<repository>/`.
 
 The app and its public assets use relative URLs so they work from the repository's project Pages URL. The `histology-practical-exam-application.zip` archive and `.course-input/` source folder are excluded from Git.
+
+## Build the Windows desktop installer
+
+On Windows, run `npm install` and then `npm run desktop:installer`. The installer is written to `release/HistoLab-Setup-1.0.0.exe`. It bundles the built app and course photos; exam progress and imported materials are stored locally on that computer. This desktop build is separate from GitHub Pages and does not replace the shareable website.
