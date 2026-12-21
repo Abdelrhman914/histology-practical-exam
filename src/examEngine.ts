@@ -100,14 +100,23 @@ export function rememberShown(kind: ExamKind, rows: ExamItem[], memory: Learning
 export function rememberResult(kind: ExamKind, result: Result, memory: Learning) {
   const time = Date.parse(result.date),
     next = { ...memory }
-  for (const row of result.rows)
+  for (const row of result.rows) {
+    if ((next[row.id]?.markedAt || 0) > time) continue
     next[row.id] = {
       seenAt: Math.max(next[row.id]?.seenAt || 0, time),
       markedAt: time,
       outcome: row.ungraded ? 'ungraded' : row.correct ? 'right' : 'wrong',
     }
+  }
   writeLocal(learningKey(kind), next)
   return next
+}
+
+export function updateResultCorrection(kind: ExamKind, result: Result) {
+  const memory = readLocal<Learning>(learningKey(kind), {}) || {}
+  const session = readLocal<ExamSession | null>(sessionKey(kind), null)
+  if (session?.result?.id === result.id) writeLocal(sessionKey(kind), { ...session, result })
+  return rememberResult(kind, result, memory)
 }
 
 function seededRandom(seed: number) {

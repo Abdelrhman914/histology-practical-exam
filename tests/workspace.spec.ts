@@ -109,14 +109,52 @@ test('setup waits for Start, enforces the count, and reports typed right and wro
   await expect.poll(() =>
     page.locator('.review-thumb').first().evaluate((image: HTMLImageElement) => image.naturalWidth),
   ).toBeGreaterThan(0)
+  const completed = (await state(page, 'cells'))!
+  const originallyRight = completed.stations[0][0]
   await page.getByRole('button', { name: 'Wrong 1', exact: true }).click()
   await expect(page.locator('.review-row')).toHaveCount(1)
   await expect(page.locator('.review-content .answer-line.expected')).toContainText('Course key')
-  await page.getByRole('button', { name: 'Right 1', exact: true }).click()
-  await expect(page.locator('.result-outcome')).toHaveText('Right')
+  const originallyWrongRow = page.locator('.review-row').first()
+  const originallyWrong = await originallyWrongRow.getAttribute('data-question-id')
+  await originallyWrongRow
+    .getByRole('button', { name: /Mark question \d+ as correct/ })
+    .click()
+  await expect(page.locator('.review-score h3')).toHaveText('2 / 2')
+  await expect(page.locator('.result-manual-note')).toHaveText('Manually corrected')
+  await expect(page.locator('.toast')).toContainText('Result updated')
+  await page.getByRole('button', { name: 'Dismiss notification' }).click()
+  let saved = (await state(page, 'cells'))!
+  expect(saved.result?.rows.find((row) => row.id === originallyWrong)).toMatchObject({
+    correct: true,
+    manualCorrection: true,
+  })
+  let memory = await page.evaluate(() =>
+    JSON.parse(localStorage.getItem('histolab.learning.v3.cells')!),
+  )
+  expect(memory[originallyWrong!].outcome).toBe('right')
   expect(remote).toEqual([])
   await nav(page, 'Session history')
+  await page.locator('.history-row').click()
+  await expect(page.getByRole('dialog')).toContainText('100% accuracy')
+  await page
+    .locator(`.review-row[data-question-id="${originallyRight}"]`)
+    .getByRole('button', { name: /Mark question \d+ as incorrect/ })
+    .click()
+  await expect(page.getByRole('dialog')).toContainText('50% accuracy')
+  await expect(page.locator('.toast')).toContainText('Result updated')
+  saved = (await state(page, 'cells'))!
+  expect(saved.result?.rows.find((row) => row.id === originallyRight)).toMatchObject({
+    correct: false,
+    manualCorrection: true,
+  })
+  memory = await page.evaluate(() =>
+    JSON.parse(localStorage.getItem('histolab.learning.v3.cells')!),
+  )
+  expect(memory[originallyRight].outcome).toBe('wrong')
   await page.reload()
+  await nav(page, 'Practical cells')
+  await expect(page.locator('.review-score h3')).toHaveText('1 / 2')
+  await nav(page, 'Session history')
   await page.locator('.history-row').click()
   await expect(page.getByRole('dialog')).toContainText('50% accuracy')
 })
@@ -292,6 +330,13 @@ test('practical questions count photos; each brings all its questions and is mar
   await page.getByRole('button', { name: `Wrong ${wrong}`, exact: true }).click()
   await expect(page.locator('.review-row')).toHaveCount(wrong)
   await expect(page.locator('.self-mark-line')).toHaveCount(wrong)
+  await page
+    .locator('.review-row')
+    .first()
+    .getByRole('button', { name: /Mark question \d+ as correct/ })
+    .click()
+  await expect(page.locator('.review-score h3')).toHaveText(`${right + 1} / ${right + wrong}`)
+  await expect(page.locator('.result-manual-note')).toBeVisible()
 })
 
 test('paper photo count fixes the exam duration, even with a legacy timing preference', async ({

@@ -13,7 +13,15 @@ import {
 } from 'lucide-react'
 import { twoDigits, type Result } from '../data'
 
-export function ResultReview({ result, onAgain }: { result: Result; onAgain?: () => void }) {
+export function ResultReview({
+  result,
+  onAgain,
+  onCorrectChange,
+}: {
+  result: Result
+  onAgain?: () => void
+  onCorrectChange: (result: Result) => void | Promise<void>
+}) {
   const [filter, setFilter] = useState<'all' | 'right' | 'wrong' | 'ungraded'>('all'),
     [page, setPage] = useState(0)
   const right = result.rows.filter((r) => r.correct && !r.ungraded).length,
@@ -37,6 +45,18 @@ export function ResultReview({ result, onAgain }: { result: Result; onAgain?: ()
     { key: 'right', label: 'Right', count: right },
     ...(ungraded ? [{ key: 'ungraded' as const, label: 'Ungraded', count: ungraded }] : []),
   ] as const
+  async function markAnswer(id: string, correct: boolean) {
+    const row = result.rows.find((entry) => entry.id === id)
+    if (!row || row.ungraded || row.correct === correct) return
+    await onCorrectChange({
+      ...result,
+      rows: result.rows.map((entry) =>
+        entry.id === id ? { ...entry, correct, manualCorrection: true } : entry,
+      ),
+    })
+    setFilter('all')
+    setPage(0)
+  }
   return (
     <div className="result-review page-enter">
       <div className="review-score">
@@ -157,6 +177,38 @@ export function ResultReview({ result, onAgain }: { result: Result; onAgain?: ()
                 </div>
               )}
               {row.explanation && <div className="review-explanation">{row.explanation}</div>}
+              {!row.ungraded && (
+                <div
+                  className="mark-choices result-mark-choices"
+                  role="group"
+                  aria-label={`Correctness for question ${index + 1}`}
+                >
+                  <span>Mark answer:</span>
+                  <button
+                    type="button"
+                    className={row.correct ? 'picked-right' : ''}
+                    aria-label={`Mark question ${index + 1} as correct`}
+                    aria-pressed={row.correct}
+                    onClick={() => void markAnswer(row.id, true)}
+                  >
+                    <Check size={13} />
+                    Correct
+                  </button>
+                  <button
+                    type="button"
+                    className={!row.correct ? 'picked-wrong' : ''}
+                    aria-label={`Mark question ${index + 1} as incorrect`}
+                    aria-pressed={!row.correct}
+                    onClick={() => void markAnswer(row.id, false)}
+                  >
+                    <X size={13} />
+                    Incorrect
+                  </button>
+                  {row.manualCorrection && (
+                    <span className="result-manual-note">Manually corrected</span>
+                  )}
+                </div>
+              )}
               {row.source && (
                 <div className="result-source">
                   {row.source}

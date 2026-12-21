@@ -770,8 +770,22 @@
   font-weight: 550;
 }
 .mark-choices {
+  display: flex;
+  align-items: center;
   gap: 7px;
   margin-top: 9px;
+}
+.result-mark-choices {
+  flex-wrap: wrap;
+  margin-top: 11px;
+}
+.result-mark-choices > span:first-child {
+  color: #75836c;
+  font-size: 10px;
+}
+.result-mark-choices .result-manual-note {
+  color: #718964;
+  font-size: 10px;
 }
 .mark-choices button {
   display: inline-flex;

@@ -41,6 +41,7 @@ export interface ReviewRow extends ResponseRecord {
   prompt: string
   expected: string
   explanation: string
+  manualCorrection?: boolean
   station?: number
   part?: number
   selfMarked?: boolean

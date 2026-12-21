@@ -43,6 +43,7 @@ interface Props {
   onKindChange: (kind: 'judgement' | 'names') => void
   onMaterials: () => void
   onFinish: (r: Result) => void
+  onResultChange: (r: Result) => void | Promise<void>
   notify: (s: string) => void
 }
 
@@ -54,6 +55,7 @@ export default function ExamWorkspace({
   onKindChange,
   onMaterials,
   onFinish,
+  onResultChange,
   notify,
 }: Props) {
   const paper = kind === 'questions',
@@ -146,6 +148,18 @@ export default function ExamWorkspace({
     changeMemory(rememberResult(kind, result, memoryRef.current))
     persist({ ...s, phase: 'complete', paused: false, result })
     onFinish(result)
+  }
+  async function correctResult(result: Result) {
+    const current = sessionRef.current
+    if (current?.result?.id === result.id) persist({ ...current, result })
+    await onResultChange(result)
+    changeMemory(
+      loadLearning(
+        kind,
+        items,
+        [...history.filter((saved) => saved.id !== result.id), result],
+      ),
+    )
   }
   function advance({
     expired = false,
@@ -361,6 +375,7 @@ export default function ExamWorkspace({
       ) : session.phase === 'complete' && session.result ? (
         <ResultReview
           result={session.result}
+          onCorrectChange={correctResult}
           onAgain={() => {
             persist(null)
             setError('')

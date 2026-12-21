@@ -21,6 +21,7 @@ import {
   type Result,
   type View,
 } from './data'
+import { updateResultCorrection } from './examEngine'
 import Sidebar from './components/Sidebar'
 import Modal from './components/Modal'
 import ExamWorkspace from './components/ExamWorkspace'
@@ -148,6 +149,20 @@ export default function App() {
       notify('Result available in this session, but device storage is unavailable.')
     })
   }
+  async function changeResult(result: Result) {
+    const next = results.map((saved) => (saved.id === result.id ? result : saved))
+    setResults(next)
+    if (review?.id === result.id) setReview(result)
+    if (result.kind) updateResultCorrection(result.kind, result)
+    try {
+      await set('histolab.pdf-history.v2', next)
+    } catch {
+      setStorageError(true)
+      notify('Correction is visible for this session, but device storage is unavailable.')
+      return
+    }
+    notify('Result updated. Future exams will use your correction.')
+  }
   const kind: ExamKind = view === 'oral' ? oralKind : view === 'questions' ? 'questions' : 'cells'
   const bank = useMemo(() => getBank(courseItems, kind), [courseItems, kind])
   const initial = profile.trim().slice(0, 1).toUpperCase() || 'S'
@@ -242,6 +257,7 @@ export default function App() {
               onKindChange={setOralKind}
               onMaterials={() => navigate('materials')}
               onFinish={saveResult}
+              onResultChange={changeResult}
               notify={notify}
             />
           )}
@@ -307,7 +323,7 @@ export default function App() {
       )}
       {review && (
         <Modal title={review.title} eyebrow="SESSION REVIEW" wide onClose={() => setReview(null)}>
-          <ResultReview result={review} />
+          <ResultReview result={review} onCorrectChange={changeResult} />
         </Modal>
       )}
       {toast && (
