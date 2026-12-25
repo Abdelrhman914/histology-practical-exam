@@ -58,3 +58,4 @@ The app and its public assets use relative URLs so they work from the repository
 ## Build the Windows desktop installer
 
 On Windows, run `npm install` and then `npm run desktop:installer`. The installer is written to `release/HistoLab-Setup-1.0.0.exe`. It bundles the built app and course photos; exam progress and imported materials are stored locally on that computer. This desktop build is separate from GitHub Pages and does not replace the shareable website.
+and the link to see the work https://abdelrhman914.github.io/histology-practical-exam/
